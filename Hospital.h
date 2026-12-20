@@ -22,7 +22,7 @@ inline bool operator<(const Patient& a, const Patient& b) {
 inline bool operator==(const Patient& a, const Patient& b) {
     return a.arrival == b.arrival;
 }
-
+//youssef Abdelatty 2025/11120
 struct Department {
     std::string name;
     BinomialHeap<Patient> queue;
