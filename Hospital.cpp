@@ -90,6 +90,7 @@ int Hospital::mergeDepartments(int into, int from, MergeWatcher<Patient>* watche
     return links;
 }
 
+//Omar Mahmoud 2507617
 bool Hospital::save(std::string file) const {
     std::string temp = file + ".tmp";
     std::ofstream out(temp);
