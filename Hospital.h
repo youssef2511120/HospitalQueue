@@ -12,6 +12,7 @@ struct Patient {
     int level = 3;
 };
 
+//Omar Mahmoud 2507617
 inline bool operator<(const Patient& a, const Patient& b) {
     if (a.level != b.level) {
         return a.level < b.level;
