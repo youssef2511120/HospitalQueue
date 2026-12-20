@@ -19,7 +19,7 @@ struct HeapPicture {
     int winner = 0;
     int loser = 0;
 };
-
+// ahmed yasser / 07917
 class Gui {
 public:
     Gui(std::string dataFile, float scale);
