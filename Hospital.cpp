@@ -55,7 +55,7 @@ void Hospital::addPatient(int dept, Patient p) {
     nextArrival_++;
     departments_[dept]->queue.insert(p);
 }
-
+// Omar Mohamed Mostafa 25/03723
 void Hospital::setLevel(int dept, int arrival, int level) {
     BinomialHeap<Patient>& queue = departments_[dept]->queue;
     HeapNode<Patient>* node = queue.find(patientNumber(arrival));
