@@ -43,7 +43,7 @@ bool createDevice(HWND window) {
     createTarget();
     return true;
 }
-
+// Omar Mohamed Mostafa 25/03723
 LRESULT CALLBACK windowProc(HWND window, UINT message, WPARAM w, LPARAM l) {
     if (ImGui_ImplWin32_WndProcHandler(window, message, w, l)) {
         return 1;
@@ -123,7 +123,7 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
 
     Gui gui(dataFilePath(), scale);
     ShowWindow(window, SW_SHOWDEFAULT);
-
+// Omar Mohamed Mostafa 25/03723
     MSG msg = {};
     while (msg.message != WM_QUIT) {
         if (IsIconic(window)) {
