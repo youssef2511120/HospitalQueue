@@ -32,6 +32,8 @@ private:
     ImFont* titleFont_ = nullptr;
     bool saveFailed_ = false;
 
+
+//Omar Mahmoud 2507617
     int selected_ = 0;
     bool showList_ = false;
     HeapPicture picture_;
