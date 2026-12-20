@@ -52,7 +52,8 @@ private:
 
     void refresh(bool save);
     void openDialog(const char* id, Patient patient = Patient());
-    void startMerge(int from);
+   //Omar Mohamed Mostafa 225/03723
+void startMerge(int from);
 
     void drawSidebar();
     void drawDepartment();
