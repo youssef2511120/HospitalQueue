@@ -105,7 +105,7 @@ bool drawOneFrame(Gui& gui) {
     }
     return true;
 }
-
+// ahmed yasser / 07917
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
     SetProcessDPIAware();
     float scale = GetDpiForSystem() / 96.0f;
