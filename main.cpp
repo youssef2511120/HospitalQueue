@@ -89,7 +89,7 @@ std::string dataFilePath() {
     int lastSlash = (int)path.find_last_of('\\');
     return path.substr(0, lastSlash + 1) + "patients.txt";
 }
-
+//Omar mahmoud 2507167
 bool drawOneFrame(Gui& gui) {
     ImGui_ImplDX11_NewFrame();
     ImGui_ImplWin32_NewFrame();
