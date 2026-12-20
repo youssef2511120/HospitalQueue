@@ -30,7 +30,7 @@ void collect(const HeapNode<Patient>* node, std::vector<Patient>& out) {
         node = node->sibling;
     }
 }
-
+// ahmed yasser / 07917
 std::vector<Patient> Hospital::sortedPatients(int dept) const {
     std::vector<Patient> out;
     collect(departments_[dept]->queue.roots(), out);
