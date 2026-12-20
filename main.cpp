@@ -67,7 +67,7 @@ LRESULT CALLBACK windowProc(HWND window, UINT message, WPARAM w, LPARAM l) {
     }
     return DefWindowProcW(window, message, w, l);
 }
-
+// ahmed yasser / 07917
 HWND createMainWindow(HINSTANCE instance, float scale) {
     WNDCLASSW windowClass = {};
     windowClass.lpfnWndProc = windowProc;
