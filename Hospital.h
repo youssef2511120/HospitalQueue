@@ -47,6 +47,7 @@ public:
     void setLevel(int dept, int arrival, int level);
     void removePatient(int dept, int arrival);
     int mergeDepartments(int into, int from, MergeWatcher<Patient>* watcher);
+//Fares 2025/4371
 
     bool save(std::string file) const;
     bool load(std::string file);
