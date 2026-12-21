@@ -42,6 +42,7 @@ private:
     std::vector<HeapPicture> mergeSteps_;
     int mergeStep_ = 0;
     std::string mergeTitle_;
+//Fares 2025/4371
 
     const char* dialogToOpen_ = nullptr;
     Patient form_;
